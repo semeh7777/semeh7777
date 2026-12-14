@@ -75,5 +75,5 @@ Arabe • Français • Anglais
 ---
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Semah Dridi" width="100%" />
+  <img src="footer.svg" alt="Semah Dridi" width="100%" />
 </div>
