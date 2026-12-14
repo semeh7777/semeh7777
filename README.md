@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Semah Dridi, Développeur Full Stack" width="100%" />
+  <img src="header.svg" alt="Semah Dridi, Développeur Full Stack" width="100%" />
 </div>
 
 <p align="center">
@@ -23,7 +23,7 @@ Développeur Full Stack passionné, titulaire d'une **Licence en Développement 
 ### 🚀 Projets
 
 <div align="center">
-  <img src="./assets/highlights.svg" alt="CampOut, Tunisia Academy, gestion des colis, DevOps" width="100%" />
+  <img src="highlights.svg" alt="CampOut, Tunisia Academy, gestion des colis, DevOps" width="100%" />
 </div>
 
 ### 💼 Expérience professionnelle
